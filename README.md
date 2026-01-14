@@ -3,7 +3,7 @@
 
 ## TL;DR
 Built an end-to-end recommendation pipeline using Goodreads interaction and review data.  
-Addressed three recommendation tasks — rating prediction, read prediction, and category (genre) prediction — and evaluated multiple models against strong baselines using validation-driven selection.
+Addressed three recommendation tasks: rating prediction, read prediction, and category (genre) prediction. Evaluated multiple models against strong baselines using validation-driven selection.
 
 ---
 
